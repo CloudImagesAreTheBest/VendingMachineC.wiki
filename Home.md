@@ -1,0 +1,1 @@
+Willkommen zu unserer Getränkeautomat-Wiki!
